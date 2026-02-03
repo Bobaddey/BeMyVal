@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <link rel="icon" type="image/svg+xml" href="/vite.svg"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Be My Valentine?</title>
+        <!-- Importing Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="app">
+            <div
+                class="background-decorations">
+                <!-- Floating hearts will be added here via CSS/JS or static SVGs -->
+                <div class="floating-heart h1">❤️</div>
+                <div class="floating-heart h2">💖</div>
+                <div class="floating-heart h3">💕</div>
+                <div class="floating-heart h4">💘</div>
+                <div class="floating-heart h5">💝</div>
+            </div>
+
+            <div class="card">
+                <div class="content" id="question-content">
+                    <h1 class="title">Will you be my Valentine?</h1>
+                    <div class="gif-container">
+            <img src="/proposal.png" alt="Man kneeling with flowers proposing" class="cute-gif" id="main-gif" />
+          </div>
+                    <div class="buttons">
+                        <button id="yes-btn" class="btn yes-btn">Yes</button>
+                        <button id="no-btn" class="btn no-btn">No</button>
+                    </div>
+                </div>
+
+                <div class="content hidden" id="success-content">
+                    <h1 class="title">Yay! I knew it! ❤️</h1>
+                    <div class="gif-container">
+            <img src="/kiss.png" alt="Couple kissing with flowers" class="cute-gif" />
+          </div>
+                    <p class="message">Limitless love logic: No = Yes!</p>
+                </div>
+            </div>
+        </div>
+        <script type="module" src="/main.js"></script>
+    </body>
+</html>
